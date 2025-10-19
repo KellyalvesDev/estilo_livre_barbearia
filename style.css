@@ -1,0 +1,46 @@
+/* Personalizações para o tema da Barbearia Estilo Livre */
+body {
+    font-family: 'Arial', sans-serif;
+}
+
+.navbar-brand img {
+    margin-right: 10px;
+}
+
+#home {
+    background: url('../img/banner.jpg') no-repeat center center/cover;
+    color: white;
+    padding: 10px 0;
+}
+
+#home h1, #home p {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Imagem do banner */
+#home img {
+    width: 100px; /* define tamanho fixo */
+    max-width: 50%; /* mantém responsivo */
+    height: auto;
+    margin: 0 auto;
+    display: block;
+}
+
+.card-img-top {
+    height: 20px;
+    object-fit: cover;
+}
+
+.carousel-item {
+    padding: 20px;
+}
+
+.btn-primary {
+    background-color: #1a3c34;
+    border-color: #1a3c34;
+}
+
+.btn-primary:hover {
+    background-color: #2e5b52;
+    border-color: #2e5b52;
+}
